@@ -38,7 +38,7 @@
   "2026-12-02": true,
   "2026-12-03": true,
   "2026-12-04": true,
-  "2026-12-05": false,
+  "2026-12-05": true,
   "2026-12-06": false
  },
  "listing": {
@@ -76,7 +76,7 @@
   "2026-12-02": "[[[\"raw_data/year=2026/month=12/day=2/date_2026-12-01_hour_22_23.parquet\", 22110656], [\"raw_data/year=2026/month=12/day=2/date_2026-12-02_hour_00_01_02_03_04_05_06_07_08_09.parquet\", 42117047]], [[\"raw_data/year=2026/month=12/day=3/date_2026-12-03_hour_03_04_05_06_07_08_09_10_11_12_13_14.parquet\", 69209259]]]",
   "2026-12-03": "[[[\"raw_data/year=2026/month=12/day=3/date_2026-12-03_hour_03_04_05_06_07_08_09_10_11_12_13_14.parquet\", 69209259]], [[\"raw_data/year=2026/month=12/day=4/date_2026-12-04_hour_00_01_02_03_04_05_06_07_08_09_10_11.parquet\", 53557906], [\"raw_data/year=2026/month=12/day=4/date_2026-12-04_hour_12_13_14_15_16_17_18_19_20.parquet\", 64055038]]]",
   "2026-12-04": "[[[\"raw_data/year=2026/month=12/day=4/date_2026-12-04_hour_00_01_02_03_04_05_06_07_08_09_10_11.parquet\", 53557906], [\"raw_data/year=2026/month=12/day=4/date_2026-12-04_hour_12_13_14_15_16_17_18_19_20.parquet\", 64055038]], [[\"raw_data/year=2026/month=12/day=5/date_2026-12-04_hour_21_22_23.parquet\", 28400150], [\"raw_data/year=2026/month=12/day=5/date_2026-12-05_hour_00_01_02_03_04_05.parquet\", 27205042], [\"raw_data/year=2026/month=12/day=5/date_2026-12-05_hour_06_07_08_09_10_11_12_13_14.parquet\", 51432009], [\"raw_data/year=2026/month=12/day=5/date_2026-12-05_hour_15_16_17_18_19_20_21_22_23.parquet\", 49006536], [\"raw_data/year=2026/month=12/day=5/date_2026-12-06_hour_00_01.parquet\", 21683602]]]",
-  "2026-12-05": "[[[\"raw_data/year=2026/month=12/day=5/date_2026-12-04_hour_21_22_23.parquet\", 28400150], [\"raw_data/year=2026/month=12/day=5/date_2026-12-05_hour_00_01_02_03_04_05.parquet\", 27205042], [\"raw_data/year=2026/month=12/day=5/date_2026-12-05_hour_06_07_08_09_10_11_12_13_14.parquet\", 51432009], [\"raw_data/year=2026/month=12/day=5/date_2026-12-05_hour_15_16_17_18_19_20_21_22_23.parquet\", 49006536], [\"raw_data/year=2026/month=12/day=5/date_2026-12-06_hour_00_01.parquet\", 21683602]], [[\"raw_data/year=2026/month=12/day=6/date_2026-12-06_hour_03_04_05_06_07_08_09_10_11_12_13_14.parquet\", 50563090]]]",
-  "2026-12-06": "[[[\"raw_data/year=2026/month=12/day=6/date_2026-12-06_hour_03_04_05_06_07_08_09_10_11_12_13_14.parquet\", 50563090]], []]"
+  "2026-12-05": "[[[\"raw_data/year=2026/month=12/day=5/date_2026-12-04_hour_21_22_23.parquet\", 28400150], [\"raw_data/year=2026/month=12/day=5/date_2026-12-05_hour_00_01_02_03_04_05.parquet\", 27205042], [\"raw_data/year=2026/month=12/day=5/date_2026-12-05_hour_06_07_08_09_10_11_12_13_14.parquet\", 51432009], [\"raw_data/year=2026/month=12/day=5/date_2026-12-05_hour_15_16_17_18_19_20_21_22_23.parquet\", 49006536], [\"raw_data/year=2026/month=12/day=5/date_2026-12-06_hour_00_01.parquet\", 21683602]], [[\"raw_data/year=2026/month=12/day=6/date_2026-12-06_hour_03_04_05_06_07_08_09_10_11_12_13_14.parquet\", 50563090], [\"raw_data/year=2026/month=12/day=6/date_2026-12-06_hour_15_16_17_18_19_20_21_22_23.parquet\", 48149195], [\"raw_data/year=2026/month=12/day=6/date_2026-12-07_hour_00_01.parquet\", 20478891]]]",
+  "2026-12-06": "[[[\"raw_data/year=2026/month=12/day=6/date_2026-12-06_hour_03_04_05_06_07_08_09_10_11_12_13_14.parquet\", 50563090], [\"raw_data/year=2026/month=12/day=6/date_2026-12-06_hour_15_16_17_18_19_20_21_22_23.parquet\", 48149195], [\"raw_data/year=2026/month=12/day=6/date_2026-12-07_hour_00_01.parquet\", 20478891]], []]"
  }
 }
