@@ -5053,6 +5053,13 @@
 "name": "Bochum-Ehrenfeld",
 "state": "Nordrhein-Westfalen"
 },
+"08001040": {
+"category": 6,
+"lat": 51.80765,
+"lon": 6.607024,
+"name": "Bocholt Mussum",
+"state": "Nordrhein-Westfalen"
+},
 "08001043": {
 "category": 7,
 "lat": 49.6069522,
@@ -20620,6 +20627,20 @@
 "lon": 6.591944,
 "name": "Rheinberg (Rheinl)",
 "state": "Nordrhein-Westfalen"
+},
+"08005060": {
+"category": 6,
+"lat": 48.5100652,
+"lon": 9.21859232,
+"name": "Reutlingen-RTunlimited",
+"state": "Baden-Württemberg"
+},
+"08005061": {
+"category": 6,
+"lat": 48.4918068,
+"lon": 9.19145035,
+"name": "Reutlingen-Bösmannsäcker",
+"state": "Baden-Württemberg"
 },
 "08005062": {
 "category": 6,
@@ -36573,6 +36594,13 @@
 "lon": 11.676309,
 "name": "Zielitz Ort",
 "state": "Sachsen-Anhalt"
+},
+"08075969": {
+"category": 5,
+"lat": 49.976994,
+"lon": 7.917829,
+"name": "Rüdesheim (Rhein)",
+"state": "Hessen"
 },
 "08077434": {
 "category": 7,
