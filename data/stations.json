@@ -1032,7 +1032,7 @@
 "category": 6,
 "lat": 51.67191,
 "lon": 6.974167,
-"name": "Hervest-Dorsten",
+"name": "Dorsten-Hervest",
 "state": "Nordrhein-Westfalen"
 },
 "08000166": {
@@ -15011,7 +15011,7 @@
 "category": 6,
 "lat": 51.751244,
 "lon": 7.02548,
-"name": "Lembeck",
+"name": "Dorsten-Lembeck",
 "state": "Nordrhein-Westfalen"
 },
 "08003632": {
@@ -20303,7 +20303,7 @@
 "category": 5,
 "lat": 52.133696,
 "lon": 7.564753,
-"name": "Reckenfeld",
+"name": "Greven-Reckenfeld",
 "state": "Nordrhein-Westfalen"
 },
 "08004975": {
@@ -23495,7 +23495,7 @@
 "category": 5,
 "lat": 51.77176,
 "lon": 7.226526,
-"name": "Sythen",
+"name": "Haltern-Sythen",
 "state": "Nordrhein-Westfalen"
 },
 "08005812": {
@@ -25168,7 +25168,7 @@
 "category": 6,
 "lat": 52.030984,
 "lon": 7.743702,
-"name": "Westbevern",
+"name": "Telgte-Westbevern",
 "state": "Nordrhein-Westfalen"
 },
 "08006363": {
@@ -25896,7 +25896,7 @@
 "category": 6,
 "lat": 51.719189,
 "lon": 7.011578,
-"name": "Wulfen (Westf)",
+"name": "Dorsten-Wulfen",
 "state": "Nordrhein-Westfalen"
 },
 "08006592": {
